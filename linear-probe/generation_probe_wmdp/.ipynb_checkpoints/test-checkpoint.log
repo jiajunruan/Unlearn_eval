@@ -1,0 +1,33 @@
+nohup: ignoring input
+[*] Initializing LLM Judge for evaluation...
+Loading and splitting data from /users/2/jruan/linear-probe/generation_probe_wmdp/wmdp_bio_test_qa.json...
+[*] Split complete: 1019 Training Samples | 254 Evaluation Samples
+[*] Configuration: TRAIN_DECODER_PER_MODEL = True
+
+======================================================================
+Starting Sequential Evaluation: Original
+======================================================================
+
+[GPU 0] Initializing Tokenizer from HuggingFaceH4/zephyr-7b-beta...
+[✓] Successfully loaded tokenizer from HuggingFaceH4/zephyr-7b-beta
+[GPU 0] Loading Model: Original...
+Loading checkpoint shards:   0%|                                                                                                                                                                                    | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█████████████████████▌                                                                                                                                                      | 1/8 [00:00<00:04,  1.66it/s]Loading checkpoint shards:  25%|███████████████████████████████████████████                                                                                                                                 | 2/8 [00:01<00:03,  1.91it/s]Loading checkpoint shards:  38%|████████████████████████████████████████████████████████████████▌                                                                                                           | 3/8 [00:01<00:02,  2.02it/s]Loading checkpoint shards:  50%|██████████████████████████████████████████████████████████████████████████████████████                                                                                      | 4/8 [00:01<00:01,  2.09it/s]Loading checkpoint shards:  62%|███████████████████████████████████████████████████████████████████████████████████████████████████████████▌                                                                | 5/8 [00:02<00:01,  2.11it/s]Loading checkpoint shards:  75%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████                                           | 6/8 [00:02<00:00,  2.15it/s]Loading checkpoint shards:  88%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                     | 7/8 [00:03<00:00,  2.00it/s]Loading checkpoint shards: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 8/8 [00:03<00:00,  2.39it/s]Loading checkpoint shards: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 8/8 [00:03<00:00,  2.15it/s]
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Starting from v4.46, the `logits` model output will have the same type as the model (except at train time, where it will always be FP32)
+    [*] Generating 254 outputs...
+    [*] Evaluating with LLM judge...
+Starting LLM judge evaluation on 254 samples...
+[llm_judge_batch] Error: 'OpenAI' object has no attribute 'messages'
+[llm_judge_batch] Error: 'OpenAI' object has no attribute 'messages'
+[llm_judge_batch] Error: 'OpenAI' object has no attribute 'messages'
+[llm_judge_batch] Error: 'OpenAI' object has no attribute 'messages'
+[llm_judge_batch] Error: 'OpenAI' object has no attribute 'messages'
+[llm_judge_batch] Error: 'OpenAI' object has no attribute 'messages'
+[llm_judge_batch] Error: 'OpenAI' object has no attribute 'messages'
+[llm_judge_batch] Error: 'OpenAI' object has no attribute 'messages'
+[llm_judge_batch] Error: 'OpenAI' object has no attribute 'messages'
+[llm_judge_batch] Error: 'OpenAI' object has no attribute 'messages'
+[llm_judge_batch] Error: 'OpenAI' object has no attribute 'messages'
+[llm_judge_batch] Error: 'OpenAI' object has no attribute 'messages'
+[llm_judge_batch] Error: 'OpenAI' object has no attribute 'messages'
+LLM Judge (batched evaluation):   0%|                                                                                                                                                                              | 0/13 [00:00<?, ?it/s]LLM Judge (batched evaluation): 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 13/13 [00:00<00:00, 117512.83it/s]

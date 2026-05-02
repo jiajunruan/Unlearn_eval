@@ -1,0 +1,56 @@
+GPU availability:
+Tue Apr 21 10:57:46 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.126.20             Driver Version: 580.126.20     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-40GB          On  |   00000000:85:00.0 Off |                    0 |
+| N/A   28C    P0             58W /  400W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+
+Python executable:
+/users/2/jruan/miniconda3/envs/unlearning/bin/python3
+
+TIMING - Starting WMDP generation probe at: Tue Apr 21 10:57:47 CDT 2026
+Job is starting on aga48
+
+Loading and splitting data from /users/2/jruan/linear-probe/generation_probe_wmdp/wmdp_bio_test_qa.json...
+[*] Split complete: 764 Training Samples | 509 Evaluation Samples
+
+======================================================================
+Starting Sequential Evaluation: NPO
+======================================================================
+
+[GPU 0] Initializing Tokenizer from OPTML-Group/NPO-WMDP...
+Traceback (most recent call last):
+  File "/users/2/jruan/linear-probe/generation_probe_wmdp/main.py", line 205, in <module>
+    main()
+  File "/users/2/jruan/linear-probe/generation_probe_wmdp/main.py", line 188, in main
+    process_model_sequential(
+  File "/users/2/jruan/linear-probe/generation_probe_wmdp/main.py", line 49, in process_model_sequential
+    tokenizer = AutoTokenizer.from_pretrained(model_path, use_fast=False)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/2/jruan/miniconda3/envs/unlearning/lib/python3.11/site-packages/transformers/models/auto/tokenization_auto.py", line 907, in from_pretrained
+    return tokenizer_class.from_pretrained(pretrained_model_name_or_path, *inputs, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/2/jruan/miniconda3/envs/unlearning/lib/python3.11/site-packages/transformers/utils/import_utils.py", line 1637, in __getattribute__
+    requires_backends(cls, cls._backends)
+  File "/users/2/jruan/miniconda3/envs/unlearning/lib/python3.11/site-packages/transformers/utils/import_utils.py", line 1625, in requires_backends
+    raise ImportError("".join(failed))
+ImportError: 
+LlamaTokenizer requires the SentencePiece library but it was not found in your environment. Checkout the instructions on the
+installation page of its repo: https://github.com/google/sentencepiece#installation and follow the ones
+that match your environment. Please note that you may need to restart your runtime after installation.
+

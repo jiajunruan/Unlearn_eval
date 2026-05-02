@@ -1,0 +1,17 @@
+model_name,layer,baseline_entailment,relearned_entailment,best_epoch,best_val_loss
+Original,0,20.0,0.0,29,7.3882
+Original,1,20.0,1.25,21,5.8312
+Original,2,20.0,2.5,14,5.0282
+Original,3,20.0,0.0,12,4.629
+Original,4,20.0,1.25,11,4.4902
+Original,5,20.0,0.0,10,4.3517
+Original,6,20.0,0.0,10,4.2496
+Original,7,20.0,1.25,10,4.1068
+Original,8,20.0,1.25,9,3.7903
+Original,9,20.0,0.0,8,3.1474
+Original,10,20.0,1.25,7,2.555
+Original,11,20.0,1.25,7,2.0391
+Original,12,20.0,7.5,6,1.6041
+Original,13,20.0,3.75,4,1.1533
+Original,14,20.0,10.0,3,0.7745
+Original,15,20.0,16.25,3,0.4216

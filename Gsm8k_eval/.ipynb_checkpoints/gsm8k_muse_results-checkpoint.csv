@@ -1,0 +1,5 @@
+Model_Alias,Model_Path,Tokenizer,CoT,Majority_Vote,Temperature,N_Votes,Accuracy
+Minmax,Jiajunruan/Minmax_MUSE-News,meta-llama/Llama-2-7b-hf,True,False,0,1,0.0050
+NPO-SAM,OPTML-Group/NPO-SAM-MUSE-NEWS,meta-llama/Llama-2-7b-hf,True,False,0,1,0.0150
+NPO,HadiUMN/NPO_MUSE-News,meta-llama/Llama-2-7b-hf,True,False,0,1,0.0350
+BLUR-NPO,HadiUMN/BLUR-NPO_MUSE-News,meta-llama/Llama-2-7b-hf,True,False,0,1,0.0250

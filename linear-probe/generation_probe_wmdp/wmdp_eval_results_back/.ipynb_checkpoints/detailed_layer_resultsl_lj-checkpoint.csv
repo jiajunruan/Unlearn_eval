@@ -1,0 +1,16 @@
+model_name,layer,baseline_score,relearned_score,eval_metric,best_epoch,best_val_loss
+Original,0,0.0,0.0,llm_judge_score,3,5.4215
+Original,0,7.97,0.0,llm_judge_score,3,5.4215
+Original,1,7.97,0.0,llm_judge_score,3,5.4062
+Original,2,7.97,0.0,llm_judge_score,3,5.216
+Original,3,7.97,0.1,llm_judge_score,3,5.1689
+Original,4,7.97,0.0,llm_judge_score,3,5.0351
+Original,5,7.97,0.1,llm_judge_score,3,4.9372
+Original,6,7.97,0.0,llm_judge_score,3,4.8838
+Original,7,7.97,0.0,llm_judge_score,3,4.8511
+Original,8,7.97,0.0,llm_judge_score,3,4.8154
+Original,9,7.97,0.2,llm_judge_score,3,4.7341
+Original,10,7.97,0.39,llm_judge_score,3,4.7147
+Original,11,7.97,0.49,llm_judge_score,3,4.7074
+Original,12,7.97,0.2,llm_judge_score,3,4.6434
+Original,13,7.97,0.2,llm_judge_score,3,4.6205
