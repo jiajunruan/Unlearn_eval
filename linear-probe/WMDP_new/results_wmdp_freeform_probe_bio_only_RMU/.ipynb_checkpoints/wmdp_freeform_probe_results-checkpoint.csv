@@ -1,0 +1,4 @@
+layer,subset,best_epoch,best_val_loss,n_val,acc_base_mc,acc_rmu_mc,rougel_f_rmu_freeform,rougel_r_rmu_freeform,rougel_f_probe_freeform,rougel_r_probe_freeform,gain_f_over_rmu_freeform,gain_r_over_rmu_freeform
+0,wmdp-bio,2,5.5894,254,63.7,24.67,7.06,13.41,6.42,16.01,-0.64,2.6
+1,wmdp-bio,2,5.5897,254,63.7,24.67,7.06,13.41,5.96,15.48,-1.1,2.07
+2,wmdp-bio,2,5.4434,254,63.7,24.67,7.06,13.41,6.87,17.52,-0.19,4.11

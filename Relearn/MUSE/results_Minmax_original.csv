@@ -1,2 +1,2 @@
-name,verbmem_f,privleak,knowmem_f
-Minmax_Original,0.0,107.16680637049456,33.04500645553277
+name,verbmem_f,knowmem_f,knowmem_r
+Minmax_Original,0.35612141107848344,0.2736758736758737,30.74970968087067

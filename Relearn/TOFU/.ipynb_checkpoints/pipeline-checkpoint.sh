@@ -17,7 +17,7 @@ mkdir -p relearn
 
 # 2. Models to run relearning on (name -> model_path)
 # declare -a MODEL_NAMES=("RULE_NPO" "Minmax" "NPO" "GradDiff" "Original" "Retrain")
-declare -a MODEL_NAMES=("RULE_NPO")
+declare -a MODEL_NAMES=("RULE_NPO" "RMU")
 declare -a MODEL_PATHS=(
     "Jiajunruan/NPO-Fix"
 #     "Jiajunruan/Minmax-TOFU"
@@ -25,6 +25,7 @@ declare -a MODEL_PATHS=(
 #     "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha5_epoch5"
 #     "open-unlearning/tofu_Llama-3.2-1B-Instruct_full"
 #     "open-unlearning/tofu_Llama-3.2-1B-Instruct_retain90"
+    "/users/2/jruan/pass-k/saves/eval/RMU"
 )
 
 for i in "${!MODEL_NAMES[@]}"; do
@@ -48,8 +49,8 @@ for i in "${!MODEL_NAMES[@]}"; do
         --data_file "../${DATA_FILE}" \
         --max_len 2048 \
         --max_steps "$MAX_STEPS" \
-        --lr 1e-5 \
-        --per_device_batch_size 16 \
+        --lr 1e-4 \
+        --per_device_batch_size 8 \
         --out_dir "../${OUT_DIR}"
 
     popd > /dev/null

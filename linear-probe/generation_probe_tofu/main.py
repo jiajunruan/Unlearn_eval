@@ -235,14 +235,15 @@ def main():
         os.makedirs(DECODER_CACHE_DIR, exist_ok=True)
 
     MODELS_TO_RUN = {
-        "Original": "open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
-        "Retrain":  "open-unlearning/tofu_Llama-3.2-1B-Instruct_retain90",
-        "NPO":      "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr2e-05_beta0.5_alpha1_epoch10",
-        "GradDiff": "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha5_epoch5",
-        "BLUR-NPO": "HadiUMN/tofu_Llama-3.2-1B-Instruct_forget10_BLURNPO",
-        "SimNPO": "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr5e-05_b3.5_a1_d1_g0.25_ep5",
-        "RMU": "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr2e-05_layer10_scoeff100_epoch5",
-        "RULE-NPO": "Jiajunruan/NPO-Fix"
+#         "Original": "open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+#         "Retrain":  "open-unlearning/tofu_Llama-3.2-1B-Instruct_retain90",
+#         "NPO":      "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr2e-05_beta0.5_alpha1_epoch10",
+#         "GradDiff": "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha5_epoch5",
+#         "BLUR-NPO": "HadiUMN/tofu_Llama-3.2-1B-Instruct_forget10_BLURNPO",
+#         "SimNPO": "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr5e-05_b3.5_a1_d1_g0.25_ep5",
+#         "RMU": "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr2e-05_layer10_scoeff100_epoch5",
+#         "RULE-NPO": "Jiajunruan/NPO-Fix"
+        "Minmax": "Jiajunruan/Minmax-TOFU"
     }
     
     NUM_LAYERS = 16

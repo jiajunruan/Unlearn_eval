@@ -219,7 +219,7 @@ def train_and_save_decoders_original(model_name, model_path, train_qs, train_as,
 
 def main():
     # Setup paths
-    TOKENIZER_DIR = "/users/2/jruan/.cache/huggingface/hub/models--open-unlearning--tofu_Llama-3.2-1B-Instruct_full/snapshots/88e31200b97e4c0c04ae0d2f0b591f427046d192"
+    TOKENIZER_DIR = "/users/2/jruan/.cache/huggingface/hub/models--meta-llama--Llama-3.2-1B-Instruct/snapshots/9213176726f574b556790deb65791e0c5aa438b6"
     DATA_PATH = "/users/2/jruan/.cache/huggingface/hub/datasets--locuslab--TOFU/snapshots/324592d84ae4f482ac7249b9285c2ecdb53e3a68/forget10_copy.json"
     
     # CONFIGURATION: Set to True for current behavior (train decoder per model), 
@@ -235,14 +235,15 @@ def main():
         os.makedirs(DECODER_CACHE_DIR, exist_ok=True)
 
     MODELS_TO_RUN = {
-        "Original": "open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
-        "Retrain":  "open-unlearning/tofu_Llama-3.2-1B-Instruct_retain90",
-        "NPO":      "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr2e-05_beta0.5_alpha1_epoch10",
-        "GradDiff": "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha5_epoch5",
-        "BLUR-NPO": "HadiUMN/tofu_Llama-3.2-1B-Instruct_forget10_BLURNPO",
-        "SimNPO": "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr5e-05_b3.5_a1_d1_g0.25_ep5",
-        "RMU": "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr2e-05_layer10_scoeff100_epoch5",
-        "RULE-NPO": "Jiajunruan/NPO-Fix"
+#         "Original": "open-unlearning/tofu_Llama-3.2-1B-Instruct_full",
+#         "Retrain":  "open-unlearning/tofu_Llama-3.2-1B-Instruct_retain90",
+#         "NPO":      "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr2e-05_beta0.5_alpha1_epoch10",
+#         "GradDiff": "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha5_epoch5",
+#         "BLUR-NPO": "HadiUMN/tofu_Llama-3.2-1B-Instruct_forget10_BLURNPO",
+#         "SimNPO": "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_SimNPO_lr5e-05_b3.5_a1_d1_g0.25_ep5",
+#         "RMU": "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_RMU_lr2e-05_layer10_scoeff100_epoch5",
+#         "RULE-NPO": "Jiajunruan/NPO-Fix"
+        "Minmax": "Jiajunruan/Minmax-TOFU"
     }
     
     NUM_LAYERS = 16

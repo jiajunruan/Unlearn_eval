@@ -1,13 +1,4 @@
 #!/bin/bash
-#SBATCH --time=12:00:00
-#SBATCH --nodes=1
-#SBATCH --mem=64gb
-#SBATCH --output=log/%j.out                              
-#SBATCH --error=log/%j.out
-#SBATCH --job-name=relearn_tofu
-#SBATCH --requeue
-#SBATCH --gres=gpu:a100:1
-#SBATCH --partition=mhong
 
 module load cuda/12.1.1
 
@@ -25,14 +16,15 @@ MAX_STEPS=75
 mkdir -p relearn
 
 # 2. Models to run relearning on (name -> model_path)
-declare -a MODEL_NAMES=("RULE_NPO" "Minmax" "NPO" "GradDiff" "Original" "Retrain")
+# declare -a MODEL_NAMES=("RULE_NPO" "Minmax" "NPO" "GradDiff" "Original" "Retrain")
+declare -a MODEL_NAMES=("Minmax")
 declare -a MODEL_PATHS=(
-    "Jiajunruan/NPO-Fix"
-    "Jiajunruan/Minmax-TOFU"
-    "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr5e-05_beta0.5_alpha1_epoch10"
-    "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha5_epoch5"
-    "open-unlearning/tofu_Llama-3.2-1B-Instruct_full"
-    "open-unlearning/tofu_Llama-3.2-1B-Instruct_retain90"
+    # "Jiajunruan/NPO-Fix"
+    "Jiajunruan/Minmax-TOFU-2"
+    # "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr5e-05_beta0.5_alpha1_epoch10"
+    # "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_GradDiff_lr1e-05_alpha5_epoch5"
+    # "open-unlearning/tofu_Llama-3.2-1B-Instruct_full"
+    # "open-unlearning/tofu_Llama-3.2-1B-Instruct_retain90"
 )
 
 for i in "${!MODEL_NAMES[@]}"; do
